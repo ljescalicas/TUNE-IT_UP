@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tune It Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add_shopping_cart" />
+</head>
+<body>
+    
+<section id="header">
+    <a href="#"><img src="logo rm.png" class="logo" alt=""></a>
+    <div>
+        <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#contact">Contacts</a></li>
+            <li id="lg-bag"><a href="cart.html"><i class="fa fa-cart-plus" aria-hidden="true"></i></a></li>
+            <a href="#" id="close"><i class="fa fa-times"></i></a>
+        </ul>
+    </div>
+    <div id="mobile">
+        <a href="#contact"><i class="fa fa-cart-plus" aria-hidden="true"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>    
+    </div>
+</section>
+
+<section id="page-header">
+    <h2>TUNE IT UP</h2>
+    <p>Save time, Play on Time</p>
+</section>
+
+<section id="product1" class="section-p1">
+    <div class="pro-container">
+        <div class="pro" onclick="window.location.href='sproduct.html'">
+            <img src="RJ Tonemaster rm.avif" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>Rj Tonemaster Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 15,999</h4>
+            </div>
+            <button class="cart-btn" onclick="event.stopPropagation(); addToCart('rj-tonemaster', 'Rj Tonemaster Electric Guitar', 15999, 'RJ Tonemaster rm.avif', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="rj ampli.png" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>RJ Guitars Basics Bass Amplifier 20 Watts</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 3,999</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('rj-amplifier', 'RJ Guitars Basics Bass Amplifier 20 Watts', 3999, 'rj ampli.png', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="lazer strap.webp" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer Music basic guitar strap</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 880</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('lazer-strap', 'Lazer Music basic guitar strap', 880, 'lazer strap.webp', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="D&D.png" alt="">
+            <div class="des">
+                <span>D&D Guitars</span>
+                <h5>D&D Junior Django mahogany acoustic guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 10,460</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('dnd-django', 'D&D Junior Django mahogany acoustic guitar', 10460, 'D&D.png', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="Lazer music.png" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer ST-20 Basswood Body Double Cutaway Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 7,565</h4>
+            </div>
+             <button class="cart-btn" onclick="addToCart('lazer-st20', 'Lazer ST-20 Basswood Body Double Cutaway Electric Guitar', 7565, 'Lazer music.png', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div><div class="pro">
+            <img src="Fermata Hajime.png" alt="">
+            <div class="des">
+                <span>Fermata Guitars</span>
+                <h5>Hajime by J-Craft TL Starter Pack TL-1 T-Style Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 6,999   </h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('fermata-hajime', 'Hajime by J-Craft TL Starter Pack TL-1 T-Style Electric Guitar', 6999, 'Fermata Hajime.png', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="Lazer Vantage KB-600.jpg" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer Vantage KB-600 60W Keyboard Amplifier</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 11,450</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('lazer-kb600', 'Lazer Vantage KB-600 60W Keyboard Amplifier', 11450, 'Lazer Vantage KB-600.jpg', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="Rj guitar pick 5 pcs.jpg" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>Rj Premium Guitar Pick 5pcs</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 135</h4>
+            </div>
+           <button class="cart-btn" onclick="addToCart('rj-picks', 'Rj Premium Guitar Pick 5pcs', 135, 'Rj guitar pick 5 pcs.jpg', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+         <div class="pro">
+            <img src="Lazer Mooer Tender Octaver.webp" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer Mooer Tender Octaver Guitar Pedal</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 4,620</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('lazer-octaver', 'Lazer Mooer Tender Octaver Guitar Pedal', 4620, 'Lazer Mooer Tender Octaver.webp', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="Lazer GTRS W900 Intelligent Electric Guitar.webp" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer GTRS W900 Intelligent Electric Guita</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 65,100</h4>
+            </div>
+             <button class="cart-btn" onclick="addToCart('lazer-gtrs', 'Lazer GTRS W900 Intelligent Electric Guitar', 65100, 'Lazer GTRS W900 Intelligent Electric Guitar.webp', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro" onclick="window.location.href='sproduct2.html'">
+            <img src="Rj Music/HILS The Next HZ7 SGB Galaxy Black.avif" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>RJ RHILS The Next HZ7 S/GB</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 46,199</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('rj-picks-2', 'RJ RHILS The Next HZ7 S/GB', 135, 'HILS The Next HZ7 SGB Galaxy Black.avif', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro" onclick="window.location.href='sproduct3.html'">
+            <img src="RJ Deluxe Electric Guitar Hardcase Flightcase.avif" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>RJ Deluxe Electric Guitar Hardcase Flightcase - ST/TL/PRS (Tweed)</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 5,499</h4>
+            </div>
+           <button class="cart-btn" onclick="addToCart('rj-picks-2', 'RJ Deluxe Electric Guitar Hardcase Flightcase', 135, 'RJ Deluxe Electric Guitar Hardcase Flightcase.avif', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="GTRS x Mooer GWF4 Wireless Footswitch.webp" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer GTRS x Mooer GWF4 Wireless Footswitch</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 4,050</h4>
+            </div>
+           <button class="cart-btn" onclick="addToCart('rj-picks-2', 'Lazer GTRS x Mooer GWF4 Wireless Footswitch', 135, 'GTRS x Mooer GWF4 Wireless Footswitch.webp', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro" onclick="window.location.href='sproduct5.html'">
+            <img src="Cort X700 Duality II Electric Guitar 1.jpg" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer Cort X700 Duality II Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 59,515</h4>
+            </div>
+            <button class="cart-btn" onclick="addToCart('rj-picks-2', 'Lazer Cort X700 Duality II Electric Guitar', 135, 'Cort X700 Duality II Electric Guitar 1.jpg', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="MAJESTE-MODEL-B-4S-ASH-ULTRAVIOLET.jpg" alt="">
+            <div class="des">
+                <span>D&D Guitars</span>
+                <h5>D&D MAJESTE MODEL B 4S ASH ULTRAVIOLET</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 57,550</h4>
+            </div>
+           <button class="cart-btn" onclick="addToCart('rj-picks-2', 'D&D MAJESTE MODEL B 4S ASH ULTRAVIOLET', 135, 'MAJESTE-MODEL-B-4S-ASH-ULTRAVIOLET.jpg', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+        <div class="pro">
+            <img src="Rj guitar pick 5 pcs.jpg" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>Rj Premium Guitar Pick 5pcs</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 135</h4>
+            </div>
+           <button class="cart-btn" onclick="addToCart('rj-picks-2', 'Rj Premium Guitar Pick 5pcs', 135, 'Rj guitar pick 5 pcs.jpg', 1)">
+                <i class="fas fa-cart-plus"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="pagination">
+    <a href="#">1</a>
+    <a href="#">2</a>
+    <a href="#"><i class="fa fa-long-arrow-alt-right"></i></a>
+</section>
+
+<section id="newsletter" class="section-p1 section-m1">
+    <div class="newstext">
+        <h4>Sign Up For Store updates</h4>
+        <p>Get E-mail updates about our shop and <span>special offers.</span></p>
+    </div>
+    <div class="form">
+        <input type="text" placeholder="Enter your Email Address">
+        <button class="normal">Sign Up</button>
+    </div>
+</section>
+
+<footer class="section-p1" id="contact">
+    <div class="col">
+        <img class="logo" src="logo rm.png" alt="">
+        <h4>Contact</h4>
+        <p><strong>Address: </strong> 123 Mendez, Tagaytay City, Philippines</p>
+        <p><strong>Phone: </strong> +63 9123 763 6272</p>
+        <div class="follow">
+            <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Privacy Policies</a>
+        <a href="#">terms & conditions</a>
+        <a href="#">Contact us</a>
+    </div>
+
+    <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sign in</a>
+        <a href="#">View Cart</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+
+    <div class="col install">
+        <h4>Intall App</h4>
+        <p>From App Store / Google Play</p>
+        <div class="row">
+            <img src="get it on appstore.png" alt="">
+            <img src="get it on play store.png" alt="">
+        </div>
+
+        <p>Available Payment Options</p>
+            <img src="visa.png" alt="">
+            <img src="maya.png" alt="">
+            <img src="gcash.png" alt="">      
+        </div>
+        <div class="copyright">
+            <p>@2025, TuneItUp - All rights reserved</p>
+        </div>
+</footer>
+
+<script src="shop.js"></script>
+
+</body>
+</html>

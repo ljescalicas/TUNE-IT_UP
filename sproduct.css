@@ -1,0 +1,123 @@
+.add-to-cart-section {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin: 100px 0;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-selector label {
+   font-weight: 600;
+    color: #333;
+}
+
+.quantity-selector input {
+    width: 80px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.quantity-selector input:focus {
+    outline: none;
+    border-color: #088178;
+}
+
+.add-to-cart-btn {
+    background: linear-gradient(135deg, #088178 0%, #066961 100%);
+    color: white;
+    border: none;
+    padding: 100px 100px;
+    font-size: 50px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(8, 129, 120, 0.3);
+}
+
+.add-to-cart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(8, 129, 120, 0.4);
+}
+
+.add-to-cart-btn:active {
+    transform: translateY(0);
+}
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #ff6b6b;
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    animation: bounce 0.3s ease;
+}
+
+@keyframes bounce {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.cart-icon-container {
+    position: relative;
+    display: inline-block;
+}
+
+.pro .cart-btn {
+    background: linear-gradient(135deg, #088178 0%, #066961 100%);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(8, 129, 120, 0.3);
+    font-size:50px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pro .cart-btn:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 4px 15px rgba(8, 129, 120, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .add-to-cart-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+            
+    .quantity-selector {
+        justify-content: center;
+    }
+            
+    .add-to-cart-btn {
+        justify-content: center;
+        width: 100%;
+    }
+}

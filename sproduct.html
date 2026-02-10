@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tune It Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add_shopping_cart" />
+</head>
+<body>
+    
+<section id="header">
+    <a href="#"><img src="images/logo rm.png" class="logo" alt=""></a>
+
+    <div>
+        <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#contact">Contacts</a></li>
+            <li id="lg-bag"><a href="cart.html"><i class="fa fa-cart-plus" aria-hidden="true"></i></a></li>
+            <a href="#" id="close"><i class="fa fa-times"></i></a>
+        </ul>
+    </div>
+    <div id="mobile">
+        <a href="cart.html"><i class="fa fa-cart-plus" aria-hidden="true"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>    
+    </div>
+</section>
+
+<section id="prodetails" class="section-p1">
+    <div class="single-pro-image">
+        <img src="images/Rj Music/RJ Tonemaster rm.avif" width="100%" id="MainImg" alt="">
+
+        <div class="small-img-group">
+        <div class="small-img-col">
+            <img src="images/Rj Music/rj tonemaster deluxe plus.avif" width="100%" class="small-img" alt="">
+        </div>
+        <div class="small-img-col">
+            <img src="images/carousel/tonemaster.jpg" width="100%" class="small-img" alt="">
+        </div>
+        <div class="small-img-col">
+            <img src="images/Rj Music/tonemaster dark knight.webp" width="100%" class="small-img" alt="">
+        </div>
+        <div class="small-img-col">
+            <img src="images/Rj Music/tonemaster verde.jpg" width="100%" class="small-img" alt="">
+        </div>
+    </div>
+    
+    </div>
+
+    <div class="single-pro-details">
+        <h6>Home / Rj Basic Guitars</h6>
+        <h4>RJ Tonemaster Electric Guitar</h4>
+        <h2>PHP 15,999</h2>
+        <select>
+            <option>Default</option>
+            <option>Quilted Whale</option>
+            <option>Dark Knight</option>
+        </select>
+        <input type="number" value="1">
+        <button class="cart-btn" onclick="event.stopPropagation(); addToCart('rj-tonemaster', 'Rj Tonemaster Electric Guitar', 15999, 'images/Rj Music/RJ Tonemaster rm.avif', 1)" v style="font-size: 20px; height: 40px; width:40px;">
+                <i class="fas fa-cart-plus"></i>
+        </button>
+        <h4>Product Details</h4>
+        <span>The RJ Professional Electrics - Tonemaster Electric Guitar Deluxe Plus SE, 
+        is a versatile instrument designed for professional musicians. Featuring die-cast tuners, 
+        a mahogany neck, and a jatoba fingerboard, this guitar delivers a smooth playing experience.
+        </span>
+        
+    </div>
+</section>
+
+<section id="product1" class="section-p1">
+    <h2>Featured Products</h2>
+    <p>Other Products</p>
+    <div class="pro-container">
+        
+        <div class="pro">
+            <img src="images/Lazer Music/Lazer music.png" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer ST-20 Basswood Body Double Cutaway Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 7,565</h4>
+            </div>
+            <a href="#"><span class="material-symbols-outlined cart">add_shopping_cart</span></i></a>
+        </div><div class="pro">
+            <img src="images/carousel/Fermata Hajime.png" alt="">
+            <div class="des">
+                <span>Fermata Guitars</span>
+                <h5>Hajime by J-Craft TL Starter Pack TL-1 T-Style Electric Guitar</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>PHP 6,999   </h4>
+            </div>
+            <a href="#"><span class="material-symbols-outlined cart">add_shopping_cart</span></i></a>
+        </div>
+        <div class="pro">
+            <img src="images/carousel/Lazer Vantage KB-600.jpg" alt="">
+            <div class="des">
+                <span>Lazer Music</span>
+                <h5>Lazer Vantage KB-600 60W Keyboard Amplifier</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 11,450</h4>
+            </div>
+            <a href="#"><span class="material-symbols-outlined cart">add_shopping_cart</span></i></a>
+        </div>
+        <div class="pro">
+            <img src="images/Rj Music/Rj guitar pick 5 pcs.jpg" alt="">
+            <div class="des">
+                <span>RJ Basic Guitars</span>
+                <h5>Rj Premium Guitar Pick 5pcs</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half"></i>
+                </div>
+                <h4>PHP 135</h4>
+            </div>
+            <a href="#"><span class="material-symbols-outlined cart">add_shopping_cart</span></i></a>
+        </div> 
+    </div>
+</section>
+
+<section id="newsletter" class="section-p1 section-m1">
+    <div class="newstext">
+        <h4>Sign Up For Store updates</h4>
+        <p>Get E-mail updates about our shop and <span>special offers.</span></p>
+    </div>
+    <div class="form">
+        <input type="text" placeholder="Enter your Email Address">
+        <button class="normal">Sign Up</button>
+    </div>
+</section>
+
+<footer class="section-p1" id="contact">
+    <div class="col">
+        <img class="logo" src="images/logo rm.png" alt="">
+        <h4>Contact</h4>
+        <p><strong>Address: </strong> 123 Mendez, Tagaytay City, Philippines</p>
+        <p><strong>Phone: </strong> +63 9123 763 6272</p>
+        <div class="follow">
+            <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Privacy Policies</a>
+        <a href="#">terms & conditions</a>
+        <a href="#">Contact us</a>
+    </div>
+
+    <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sign in</a>
+        <a href="#">View Cart</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+
+    <div class="col install">
+        <h4>Intall App</h4>
+        <p>From App Store / Google Play</p>
+        <div class="row">
+            <img src="images/icons/get it on appstore.png" alt="">
+            <img src="images/icons/get it on play store.png" alt="">
+        </div>
+
+        <p>Available Payment Options</p>
+            <img src="images/icons/visa.png" alt="">
+            <img src="images/icons/maya.png" alt="">
+            <img src="images/icons/gcash.png" alt="">      
+        </div>
+        <div class="copyright">
+            <p>@2025, TuneItUp - All rights reserved</p>
+        </div>
+</footer>
+
+<script src="sproduct.js"></script>
+</body>
+</html>
